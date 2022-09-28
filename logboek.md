@@ -1,0 +1,15 @@
+<H1>Logboek</H1>
+
+<H2>Week 1</H2>
+
+<H3>Maandag: Er was een briefing, waarna we een debriefing hebben gemaakt.
+
+Dinsdag: Ik heb een beetje geschetst.
+
+Woensdag: Ik heb mijn schetsen fatsoenlijk gemaakt. Ik heb een wireframe gemaakt en daarvan een breakdown schets. Ook heb ik de code geforkt en ben ik begonnen met mijn readme en wiki. 
+
+Donderdag: 
+
+Vrijdag:</H3>
+
+<H2>week 2</H2>
