@@ -4,7 +4,7 @@
 
 Dinsdag: Ik heb een beetje geschetst.
 
-Woensdag: Ik heb mijn schetsen fatsoenlijk gemaakt. Ik heb een wireframe gemaakt en daarvan een breakdown schets. Ook heb ik de code geforkt en ben ik begonnen met mijn readme en wiki. 
+Woensdag: Ik heb mijn schetsen fatsoenlijk gemaakt. Ik heb een wireframe gemaakt en daarvan een breakdown schets. Ook heb ik de code geforkt en ben ik begonnen met mijn readme en wiki. Ik heb ook een beginnetje gemaakt aan de code.
 
 Donderdag: 
 
