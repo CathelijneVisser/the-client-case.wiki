@@ -1,5 +1,3 @@
-<H1>Logboek</H1>
-
 <H2>Week 1</H2>
 
 <H3>Maandag: Er was een briefing, waarna we een debriefing hebben gemaakt.
