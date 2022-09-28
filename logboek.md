@@ -11,3 +11,25 @@ Donderdag:
 Vrijdag:</H3>
 
 <H2>week 2</H2>
+
+<H3>Maandag: 
+
+Dinsdag: 
+
+Woensdag:
+
+Donderdag:
+
+vrijdag:</H3>
+
+<H2>week 3</H2>
+
+<H3>Maandag: 
+
+Dinsdag: 
+
+Woensdag:
+
+Donderdag:
+
+vrijdag:</H3>
