@@ -8,17 +8,15 @@ Woensdag: Ik heb mijn schetsen fatsoenlijk gemaakt. Ik heb een wireframe gemaakt
 
 Donderdag: Ik heb veder aan mij code gewerkt, ik heb nu een basis met knoppen.
 
-Vrijdag:</H3>
+Vrijdag:Ik heb mijn javascript opgeschoont, en ben begonnen met het responsive maken van mijn website. Ik heb ook alle informatie erin gegooid.</H3>
 
 <H2>week 2</H2>
 
-<H3>Maandag: 
+<H3>Dinsdag: We hebben voor het bedrijf gepresenteerd wat we tot nu toe hebben gedaan.
 
-Dinsdag: 
+Woensdag: Ik ben veder bezig geweest met mijn website responsive maken.
 
-Woensdag:
-
-Donderdag:
+Donderdag: Ik heb mijn logboek bijgewerkt. 
 
 vrijdag:</H3>
 
