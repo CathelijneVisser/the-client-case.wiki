@@ -22,11 +22,8 @@ vrijdag:</H3>
 
 <H2>week 3</H2>
 
-<H3>Maandag: 
-
-Dinsdag: 
-
-Woensdag:
+<H3>
+Woensdag: logboek, wiki en readme bijgewerkt.
 
 Donderdag:
 
