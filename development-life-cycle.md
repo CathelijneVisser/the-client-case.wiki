@@ -5,7 +5,8 @@ We hebben een briefing gekregen, en een debriefing terug gegeven door middel van
 # Ontwerpen
 Ik heb meerdere ideeen geschetst en daarna heb ik er met een klasgenoot naar gekeken en hebben we samen de beste uitgekozen. Die heb ik veder uitgewerkt tot een breakdown schetst. Tijdens het ontwerpen lag mijn focus voornamelijk op hoe je de site op een telefoon ziet, want als mensen onderweg kijken zullen ze voornamelijk een telefoon gebruiken en geen laptop. Ik heb de huisstijl gevolgd voor de kleuren indeling. Het idee van de kozen schetst is om een lijst te hebben met de namen van de smartspaces en dan kun je op een knop drukken zodat er meer informatie te voorschijn komt. Ik heb hier voor gekozen omdat er anders te veel informatie op de site staat en het dan te onoverzichtelijk word. 
 
-![schetsten](https://user-images.githubusercontent.com/112855711/195596022-722390b1-637a-42ee-b2f1-031aa5a0026f.jpg)
+![schetsten (2)](https://user-images.githubusercontent.com/112855711/195597170-a09f75ea-168f-49b4-8cc5-d9c5c2a0c8da.jpg)
+
 
 
 # Bouwen
