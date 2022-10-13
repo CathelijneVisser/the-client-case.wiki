@@ -10,7 +10,7 @@ Ik heb meerdere ideeen geschetst en daarna heb ik er met een klasgenoot naar gek
 
 
 # Bouwen
-Ik ben begonnen met een basis maken voor de site. Ik heb een header en een lijst met de namen gemaakt, die heb ik gestijld. Daarna heb ik de knoppen gemaakt en gestijld, en de extra informatie opgeschreven. 
+Ik ben begonnen met een basis maken voor de site. Ik heb een header en een lijst met de namen gemaakt, die heb ik gestijld. Daarna heb ik de knoppen gemaakt en gestijld, en de extra informatie opgeschreven en fotos bij gezet en er voor gezorgd dat die tevoorschijn komt door op de knop te drukken. Toen heb ik ervoor gezorgd dat de website er ook goed uit ziet op een laptop scherm, en ik heb er een footer bij gemaakt. 
 
 
 # Integreren
