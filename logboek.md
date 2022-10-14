@@ -1,6 +1,6 @@
 <H2>Week 1</H2>
 
-<H3>Maandag: Er was een briefing, waarna we een debriefing hebben gemaakt.
+Maandag: Er was een briefing, waarna we een debriefing hebben gemaakt.
 
 Dinsdag: Ik heb een beetje geschetst.
 
@@ -8,23 +8,20 @@ Woensdag: Ik heb mijn schetsen fatsoenlijk gemaakt. Ik heb een wireframe gemaakt
 
 Donderdag: Ik heb veder aan mij code gewerkt, ik heb nu een basis met knoppen.
 
-Vrijdag:Ik heb mijn javascript opgeschoont, en ben begonnen met het responsive maken van mijn website. Ik heb ook alle informatie erin gegooid.</H3>
+Vrijdag:Ik heb mijn javascript opgeschoont, en ben begonnen met het responsive maken van mijn website. Ik heb ook alle informatie erin gegooid.
 
 <H2>week 2</H2>
 
-<H3>Dinsdag: We hebben voor het bedrijf gepresenteerd wat we tot nu toe hebben gedaan.
+Dinsdag: We hebben voor het bedrijf gepresenteerd wat we tot nu toe hebben gedaan.
 
 Woensdag: Ik ben veder bezig geweest met mijn website responsive maken.
 
 Donderdag: Ik heb mijn logboek bijgewerkt. 
 
-vrijdag:</H3>
-
 <H2>week 3</H2>
 
-<H3>
-Woensdag: logboek, wiki en readme bijgewerkt.
+Woensdag: Ik heb mijn logboek, wiki en readme bijgewerkt.
 
-Donderdag:
+Donderdag: Ik heb mijn logboek, wiki en readme bijgewerkt.
 
-vrijdag:</H3>
+vrijdag:  Ik heb gepresenteerd en feedback ontvangen.
